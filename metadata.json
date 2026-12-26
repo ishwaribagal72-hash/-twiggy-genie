@@ -1,0 +1,6 @@
+{
+  "name": "Twiggy Genie",
+  "description": "Order food from any AI assistant over MCP with strict dietary, allergen, budget, and confirmation safeguards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
